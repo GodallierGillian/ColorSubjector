@@ -1,0 +1,15 @@
+{        
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Lancer DevToys Debug",
+            "type": "coreclr",
+            "request": "launch",
+            "program": "${env:DevToysGuiDebugEntryPoint}",
+            "env": {
+                "EXTRAPLUGIN": "${workspaceFolder}/bin/Debug/net8.0"
+            },
+            "preLaunchTask": "build"
+        }
+    ]
+}
