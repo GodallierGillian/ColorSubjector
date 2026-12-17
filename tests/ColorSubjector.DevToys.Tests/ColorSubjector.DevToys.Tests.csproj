@@ -15,7 +15,6 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
-    <PackageReference Include="SixLabors.ImageSharp" Version="3.2.0" />
     <PackageReference Include="xunit" Version="2.9.3" />
     <PackageReference Include="xunit.runner.visualstudio" Version="3.0.2">
       <PrivateAssets>all</PrivateAssets>
@@ -29,6 +28,20 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\src\ColorSubjector.DevToys\ColorSubjector.DevToys.csproj" />
+  </ItemGroup>
+
+  <ItemGroup Label="NuGet audit">
+    <!--
+      SixLabors.ImageSharp 3.1.12 comes transitively from DevToys.Api. The extension neither uses nor ships it
+      (DevToys provides its own copy at runtime), and the fixed versions (>= 3.2) require a paid license to build
+      in Release. Only these advisories are suppressed: any new vulnerability will still be reported.
+    -->
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-gwg2-r3hj-4w44" />
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-wmxv-xphr-5c9g" />
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-j3p4-wp97-rph4" />
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-j9gm-c75j-xc9q" />
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-jjfr-hcj7-qf5w" />
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-v76p-62qx-wwq2" />
   </ItemGroup>
 
 </Project>
