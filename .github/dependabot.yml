@@ -14,6 +14,10 @@ updates:
     commit-message:
       prefix: "chore"
       include: "scope"
+    ignore:
+      # ImageSharp is provided by DevToys at runtime (never shipped by the extension),
+      # and versions >= 3.2 require a Six Labors license to build in Release.
+      - dependency-name: "SixLabors.ImageSharp"
 
   # GitHub Actions
   - package-ecosystem: "github-actions"
