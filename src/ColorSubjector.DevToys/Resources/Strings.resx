@@ -1,0 +1,468 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ShortDisplayTitle" xml:space="preserve">
+    <value>Colors</value>
+    <comment>Short title of the tool in the DevToys menu.</comment>
+  </data>
+  <data name="LongDisplayTitle" xml:space="preserve">
+    <value>Color picker, converter and palettes</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Converts a color to every format (HEX, RGB, HSL, HSV, CMYK, OKLCH…) and suggests scales, harmonies and an accessible website palette.</value>
+  </data>
+  <data name="AccessibleName" xml:space="preserve">
+    <value>Color picker and converter</value>
+  </data>
+  <data name="SearchKeywords" xml:space="preserve">
+    <value>color colour picker converter hex rgb hsl hsv cmyk oklch palette contrast wcag shade tint harmony complementary tailwind css</value>
+  </data>
+  <data name="CliDescription" xml:space="preserve">
+    <value>Converts a color to every format, or exports the palette generated from it.</value>
+  </data>
+  <data name="CliInputOptionDescription" xml:space="preserve">
+    <value>Color to analyze: #3b82f6, rgb(59 130 246), hsl(217 91% 60%), oklch(62% 0.19 260), tomato…</value>
+  </data>
+  <data name="CliExportOptionDescription" xml:space="preserve">
+    <value>Prints the palette code instead of the conversions: CssVariables, Scss, TailwindV4, TailwindV3 or Json.</value>
+  </data>
+  <data name="CliOutputOptionDescription" xml:space="preserve">
+    <value>Writes the result to this file instead of the console.</value>
+  </data>
+  <data name="CliFileWritten" xml:space="preserve">
+    <value>Written to {0}</value>
+    <comment>{0} = file path</comment>
+  </data>
+  <data name="ErrorInvalidColor" xml:space="preserve">
+    <value>Unrecognized color format: "{0}".</value>
+    <comment>{0} = user input</comment>
+  </data>
+  <data name="ErrorFileRead" xml:space="preserve">
+    <value>Unable to read the file "{0}".</value>
+    <comment>{0} = file path</comment>
+  </data>
+  <data name="ErrorFileWrite" xml:space="preserve">
+    <value>Unable to write the file "{0}".</value>
+    <comment>{0} = file path</comment>
+  </data>
+  <data name="ErrorFileSave" xml:space="preserve">
+    <value>Unable to save the file.</value>
+  </data>
+  <data name="InputTitle" xml:space="preserve">
+    <value>Color  ·  HEX, RGB, HSL, HSV, HWB, CMYK, Lab, LCH, OKLab, OKLCH or CSS name</value>
+  </data>
+  <data name="RandomButton" xml:space="preserve">
+    <value>Random</value>
+  </data>
+  <data name="InvalidColorTitle" xml:space="preserve">
+    <value>Unrecognized color format</value>
+  </data>
+  <data name="InvalidColorDescription" xml:space="preserve">
+    <value>Examples: #3b82f6 · #38f · rgb(59 130 246) · rgba(59, 130, 246, 0.5) · hsl(217 91% 60%) · hsv(217, 76%, 96%) · cmyk(76%, 47%, 0%, 4%) · oklch(62% 0.19 260) · tomato · 0xFF3B82F6 · 59, 130, 246</value>
+  </data>
+  <data name="ConversionsTitle" xml:space="preserve">
+    <value>Conversions  ·  click a row to copy its value</value>
+  </data>
+  <data name="ColumnFormat" xml:space="preserve">
+    <value>Format</value>
+  </data>
+  <data name="ColumnValue" xml:space="preserve">
+    <value>Value</value>
+  </data>
+  <data name="ColumnRemark" xml:space="preserve">
+    <value>Remark</value>
+  </data>
+  <data name="ExportTitle" xml:space="preserve">
+    <value>Palette export</value>
+  </data>
+  <data name="ExportFormatCss" xml:space="preserve">
+    <value>CSS variables</value>
+  </data>
+  <data name="ExportFormatJson" xml:space="preserve">
+    <value>JSON (design tokens)</value>
+  </data>
+  <data name="SaveButton" xml:space="preserve">
+    <value>Save…</value>
+  </data>
+  <data name="CopiedTitle" xml:space="preserve">
+    <value>Copied to clipboard</value>
+  </data>
+  <data name="SavedTitle" xml:space="preserve">
+    <value>Palette saved</value>
+  </data>
+  <data name="SaveErrorTitle" xml:space="preserve">
+    <value>Unable to save the palette</value>
+  </data>
+  <data name="PreviewEmpty" xml:space="preserve">
+    <value>Type a color to display the preview, scales and harmonies.</value>
+  </data>
+  <data name="FormatHexAlpha" xml:space="preserve">
+    <value>HEX + alpha</value>
+  </data>
+  <data name="FormatRgbCss" xml:space="preserve">
+    <value>RGB (CSS)</value>
+  </data>
+  <data name="FormatRgbLegacy" xml:space="preserve">
+    <value>RGB (legacy)</value>
+  </data>
+  <data name="FormatHslCss" xml:space="preserve">
+    <value>HSL (CSS)</value>
+  </data>
+  <data name="FormatHslLegacy" xml:space="preserve">
+    <value>HSL (legacy)</value>
+  </data>
+  <data name="FormatCssName" xml:space="preserve">
+    <value>CSS name</value>
+  </data>
+  <data name="FormatDecimal" xml:space="preserve">
+    <value>Decimal integer</value>
+  </data>
+  <data name="FormatShaderVector" xml:space="preserve">
+    <value>0-1 vector (shader)</value>
+  </data>
+  <data name="HintCmyk" xml:space="preserve">
+    <value>naive conversion, no ICC profile</value>
+  </data>
+  <data name="HintOklch" xml:space="preserve">
+    <value>ideal to create scales</value>
+  </data>
+  <data name="HintD50" xml:space="preserve">
+    <value>D50, as in CSS</value>
+  </data>
+  <data name="HintExactMatch" xml:space="preserve">
+    <value>exact match</value>
+  </data>
+  <data name="HintNearestName" xml:space="preserve">
+    <value>nearest, ΔE OK = {0}</value>
+    <comment>{0} = distance</comment>
+  </data>
+  <data name="HintDecimal" xml:space="preserve">
+    <value>0xRRGGBB in base 10</value>
+  </data>
+  <data name="SwatchBase" xml:space="preserve">
+    <value>Base</value>
+  </data>
+  <data name="SwatchTint" xml:space="preserve">
+    <value>Tint {0}%</value>
+    <comment>{0} = percentage</comment>
+  </data>
+  <data name="SwatchShade" xml:space="preserve">
+    <value>Shade {0}%</value>
+    <comment>{0} = percentage</comment>
+  </data>
+  <data name="SwatchTone" xml:space="preserve">
+    <value>Tone {0}%</value>
+    <comment>{0} = percentage</comment>
+  </data>
+  <data name="HarmonyComplementary" xml:space="preserve">
+    <value>Complementary</value>
+  </data>
+  <data name="HarmonyComplementaryDescription" xml:space="preserve">
+    <value>Opposite hue on the color wheel: maximum contrast, ideal for a call-to-action button.</value>
+  </data>
+  <data name="HarmonySplitComplementary" xml:space="preserve">
+    <value>Split complementary</value>
+  </data>
+  <data name="HarmonySplitComplementaryDescription" xml:space="preserve">
+    <value>The two neighbors of the complementary: contrasted but softer and easier to balance.</value>
+  </data>
+  <data name="HarmonyAnalogous" xml:space="preserve">
+    <value>Analogous</value>
+  </data>
+  <data name="HarmonyAnalogousDescription" xml:space="preserve">
+    <value>Neighboring hues: harmonious and calm, good for gradients and backgrounds.</value>
+  </data>
+  <data name="HarmonyTriadic" xml:space="preserve">
+    <value>Triadic</value>
+  </data>
+  <data name="HarmonyTriadicDescription" xml:space="preserve">
+    <value>Three hues 120° apart: lively and balanced; keep one dominant.</value>
+  </data>
+  <data name="HarmonyTetradic" xml:space="preserve">
+    <value>Tetradic (rectangle)</value>
+  </data>
+  <data name="HarmonyTetradicDescription" xml:space="preserve">
+    <value>Two complementary pairs: very rich, use sparingly (one main color, the others as touches).</value>
+  </data>
+  <data name="HarmonySquare" xml:space="preserve">
+    <value>Square</value>
+  </data>
+  <data name="HarmonySquareDescription" xml:space="preserve">
+    <value>Four hues 90° apart: playful and colorful palette.</value>
+  </data>
+  <data name="HarmonyMonochrome" xml:space="preserve">
+    <value>Monochrome</value>
+  </data>
+  <data name="HarmonyMonochromeDescription" xml:space="preserve">
+    <value>A single hue at several lightness levels: elegant and always consistent.</value>
+  </data>
+  <data name="RoleBackground" xml:space="preserve">
+    <value>Background</value>
+  </data>
+  <data name="RoleSurface" xml:space="preserve">
+    <value>Surface (cards)</value>
+  </data>
+  <data name="RoleBorder" xml:space="preserve">
+    <value>Border</value>
+  </data>
+  <data name="RoleText" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="RoleTextMuted" xml:space="preserve">
+    <value>Muted text</value>
+  </data>
+  <data name="RolePrimary" xml:space="preserve">
+    <value>Primary</value>
+  </data>
+  <data name="RolePrimaryHover" xml:space="preserve">
+    <value>Primary (hover)</value>
+  </data>
+  <data name="RoleOnPrimary" xml:space="preserve">
+    <value>Text on primary</value>
+  </data>
+  <data name="RoleSecondary" xml:space="preserve">
+    <value>Secondary</value>
+  </data>
+  <data name="RoleOnSecondary" xml:space="preserve">
+    <value>Text on secondary</value>
+  </data>
+  <data name="RoleAccent" xml:space="preserve">
+    <value>Accent</value>
+  </data>
+  <data name="RoleOnAccent" xml:space="preserve">
+    <value>Text on accent</value>
+  </data>
+  <data name="RoleLink" xml:space="preserve">
+    <value>Link</value>
+  </data>
+  <data name="RoleSuccess" xml:space="preserve">
+    <value>Success</value>
+  </data>
+  <data name="RoleWarning" xml:space="preserve">
+    <value>Warning</value>
+  </data>
+  <data name="RoleDanger" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="RoleInfo" xml:space="preserve">
+    <value>Information</value>
+  </data>
+  <data name="CheckTextOnBackground" xml:space="preserve">
+    <value>Text on background</value>
+  </data>
+  <data name="CheckMutedTextOnBackground" xml:space="preserve">
+    <value>Muted text on background</value>
+  </data>
+  <data name="CheckTextOnSurface" xml:space="preserve">
+    <value>Text on surface</value>
+  </data>
+  <data name="CheckLinkOnBackground" xml:space="preserve">
+    <value>Link on background</value>
+  </data>
+  <data name="CheckPrimaryButtonText" xml:space="preserve">
+    <value>Primary button text</value>
+  </data>
+  <data name="CheckSecondaryButtonText" xml:space="preserve">
+    <value>Secondary button text</value>
+  </data>
+  <data name="CheckTextOnAccent" xml:space="preserve">
+    <value>Text on accent</value>
+  </data>
+  <data name="CheckPrimaryOnBackground" xml:space="preserve">
+    <value>Primary button on background</value>
+  </data>
+  <data name="CheckAccentOnBackground" xml:space="preserve">
+    <value>Accent on background</value>
+  </data>
+  <data name="GradeUiPass" xml:space="preserve">
+    <value>OK (≥ 3)</value>
+  </data>
+  <data name="GradeFail" xml:space="preserve">
+    <value>Fail</value>
+  </data>
+  <data name="GradeAaLargeText" xml:space="preserve">
+    <value>AA large text</value>
+  </data>
+  <data name="GradeAaLargeShort" xml:space="preserve">
+    <value>AA large</value>
+  </data>
+  <data name="ExportHeader" xml:space="preserve">
+    <value>Palette generated from {0}</value>
+    <comment>{0} = base color</comment>
+  </data>
+  <data name="ExportLightRoles" xml:space="preserve">
+    <value>Roles - light theme</value>
+  </data>
+  <data name="ExportDarkRoles" xml:space="preserve">
+    <value>Roles - dark theme</value>
+  </data>
+  <data name="ExportDarkThemeHint" xml:space="preserve">
+    <value>Dark theme: automatic according to the system, or forced with &lt;html data-theme="dark"&gt;</value>
+  </data>
+  <data name="ExportDarkOverride" xml:space="preserve">
+    <value>Dark theme: roles override</value>
+  </data>
+  <data name="ExportScssMap" xml:space="preserve">
+    <value>Handy map for @each</value>
+  </data>
+  <data name="PreviewFooter" xml:space="preserve">
+    <value>Tip: click a color to copy its HEX code, or ↺ to make it the new base color. Scales and harmonies are computed in OKLCH (a perceptual space), contrasts according to WCAG 2.2.</value>
+  </data>
+  <data name="PreviewCopied" xml:space="preserve">
+    <value>Copied: </value>
+    <comment>Followed by the copied value.</comment>
+  </data>
+  <data name="PreviewCopyFailed" xml:space="preserve">
+    <value>Unable to copy: </value>
+    <comment>Followed by the value.</comment>
+  </data>
+  <data name="PreviewPasteHint" xml:space="preserve">
+    <value> copied: paste it into the Color field</value>
+    <comment>Preceded by the value.</comment>
+  </data>
+  <data name="PreviewCopyTooltip" xml:space="preserve">
+    <value>Copy {0}</value>
+    <comment>{0} = color</comment>
+  </data>
+  <data name="PreviewUseAsBase" xml:space="preserve">
+    <value>Use {0} as the base color</value>
+    <comment>{0} = color</comment>
+  </data>
+  <data name="PreviewOpenPicker" xml:space="preserve">
+    <value>Open the color picker…</value>
+  </data>
+  <data name="PreviewWhiteText" xml:space="preserve">
+    <value>White text</value>
+  </data>
+  <data name="PreviewBlackText" xml:space="preserve">
+    <value>Black text</value>
+  </data>
+  <data name="PreviewWhite" xml:space="preserve">
+    <value>white</value>
+  </data>
+  <data name="PreviewBlack" xml:space="preserve">
+    <value>black</value>
+  </data>
+  <data name="PreviewRecommendedText" xml:space="preserve">
+    <value>On this color, use {0} text.</value>
+    <comment>{0} = white / black</comment>
+  </data>
+  <data name="PreviewRelativeLuminance" xml:space="preserve">
+    <value>Relative luminance: {0}.</value>
+    <comment>{0} = number</comment>
+  </data>
+  <data name="PreviewAlphaNote" xml:space="preserve">
+    <value>Semi-transparent color: contrasts are computed on a white background.</value>
+  </data>
+  <data name="PreviewScaleTitle" xml:space="preserve">
+    <value>Scale</value>
+  </data>
+  <data name="PreviewScaleDescription" xml:space="preserve">
+    <value>Tailwind-like 50 → 950 scale, built around your color (marked ●). The small numbers give the contrast of a white / black text on each step.</value>
+  </data>
+  <data name="PreviewVariantsTitle" xml:space="preserve">
+    <value>Variants</value>
+  </data>
+  <data name="PreviewVariantsDescription" xml:space="preserve">
+    <value>Classic mixes of the color with white (tints), black (shades) and gray (tones), from 10% to 90%.</value>
+  </data>
+  <data name="PreviewTints" xml:space="preserve">
+    <value>Tints</value>
+  </data>
+  <data name="PreviewShades" xml:space="preserve">
+    <value>Shades</value>
+  </data>
+  <data name="PreviewTones" xml:space="preserve">
+    <value>Tones</value>
+  </data>
+  <data name="PreviewHarmoniesTitle" xml:space="preserve">
+    <value>Harmonies</value>
+  </data>
+  <data name="PreviewNeutralNote" xml:space="preserve">
+    <value>Your color is almost neutral (gray): harmonies rely on the hue and will therefore be very close to each other. Try a more saturated color, or use the website palette below instead (its accent is automatically colored).</value>
+  </data>
+  <data name="PreviewWebTitle" xml:space="preserve">
+    <value>Website palette</value>
+  </data>
+  <data name="PreviewWebDescription" xml:space="preserve">
+    <value>A complete set of roles (background, text, primary, secondary = analogous +35°, accent = complementary, states) in light and dark themes. Colors are automatically adjusted to meet WCAG contrasts. The matching code is in "Palette export".</value>
+  </data>
+  <data name="PreviewLightTheme" xml:space="preserve">
+    <value>Light theme</value>
+  </data>
+  <data name="PreviewDarkTheme" xml:space="preserve">
+    <value>Dark theme</value>
+  </data>
+  <data name="PreviewPrimaryLightened" xml:space="preserve">
+    <value>The primary color was lightened to remain visible on the background (contrast ≥ 3:1).</value>
+  </data>
+  <data name="PreviewPrimaryDarkened" xml:space="preserve">
+    <value>The primary color was darkened to remain visible on the background (contrast ≥ 3:1).</value>
+  </data>
+  <data name="PreviewContrastColumn" xml:space="preserve">
+    <value>Contrast</value>
+  </data>
+  <data name="PreviewRatioColumn" xml:space="preserve">
+    <value>Ratio</value>
+  </data>
+  <data name="MockSiteName" xml:space="preserve">
+    <value>MySite</value>
+  </data>
+  <data name="MockNavHome" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="MockNavProducts" xml:space="preserve">
+    <value>Products</value>
+  </data>
+  <data name="MockNavContact" xml:space="preserve">
+    <value>Contact</value>
+  </data>
+  <data name="MockSignIn" xml:space="preserve">
+    <value>Sign in</value>
+  </data>
+  <data name="MockBadge" xml:space="preserve">
+    <value>New</value>
+  </data>
+  <data name="MockHeadline" xml:space="preserve">
+    <value>A catchy headline</value>
+  </data>
+  <data name="MockParagraph" xml:space="preserve">
+    <value>A paragraph of body text to judge readability, with {0} in the middle of the sentence.</value>
+    <comment>{0} = link</comment>
+  </data>
+  <data name="MockLink" xml:space="preserve">
+    <value>a link</value>
+  </data>
+  <data name="MockPrimaryButton" xml:space="preserve">
+    <value>Get started</value>
+  </data>
+  <data name="MockSecondaryButton" xml:space="preserve">
+    <value>Secondary</value>
+  </data>
+  <data name="MockTertiaryButton" xml:space="preserve">
+    <value>Learn more</value>
+  </data>
+  <data name="MockCardTitle" xml:space="preserve">
+    <value>Card</value>
+  </data>
+  <data name="MockCardText" xml:space="preserve">
+    <value>Muted text on a surface.</value>
+  </data>
+  <data name="MockStatTitle" xml:space="preserve">
+    <value>Statistic</value>
+  </data>
+  <data name="MockStatValue" xml:space="preserve">
+    <value>+42%</value>
+  </data>
+</root>
