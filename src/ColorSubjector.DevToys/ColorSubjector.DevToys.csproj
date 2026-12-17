@@ -1,0 +1,68 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- DevToys 2.x runs on .NET 8: the extension must target net8.0 to be loaded. -->
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);NU5104;CS1591</NoWarn>
+    <RootNamespace>ColorSubjector</RootNamespace>
+    <AssemblyName>ColorSubjector</AssemblyName>
+    <!-- English is the neutral language; other languages are shipped as satellite assemblies (fr/...). -->
+    <NeutralLanguage>en</NeutralLanguage>
+    <SatelliteResourceLanguages>en;fr</SatelliteResourceLanguages>
+    <!-- SourceLink cannot read SHA-256 git repositories: commit information is not embedded. -->
+    <EnableSourceLink>false</EnableSourceLink>
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+  </PropertyGroup>
+
+  <PropertyGroup Label="NuGet package">
+    <!-- Package installable through DevToys > Manage extensions > Install an extension. -->
+    <IsPackable>true</IsPackable>
+    <PackageId>ColorSubjector.DevToys</PackageId>
+    <Version>1.0.0</Version>
+    <Title>ColorSubjector - Color picker, converter and palettes</Title>
+    <Authors>Godallier Gillian</Authors>
+    <Description>DevToys extension: color picker and converter (HEX, RGB, HSL, HSV, HWB, CMYK, Lab, LCH, OKLab, OKLCH, CSS names), 50-950 scales, harmonies, complete website palette (light/dark) with WCAG contrast checks and CSS / SCSS / Tailwind / JSON export. Available in English and French.</Description>
+    <PackageTags>color colour picker converter palette contrast wcag css tailwind</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <!-- DevToys.Api is provided by the application itself: it must not be shipped in the package. -->
+    <IncludeBuildOutput>true</IncludeBuildOutput>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The API version must be <= the installed DevToys version. -->
+    <PackageReference Include="DevToys.Api" Version="2.0.9-preview" />
+    <PackageReference Include="SixLabors.ImageSharp" Version="3.2.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Strongly typed accessor (ColorSubjector.Resources.Strings) generated at build time from Strings.resx. -->
+    <EmbeddedResource Update="Resources\Strings.resx">
+      <StronglyTypedFileName>$(IntermediateOutputPath)Strings.Designer.cs</StronglyTypedFileName>
+      <StronglyTypedLanguage>CSharp</StronglyTypedLanguage>
+      <StronglyTypedNamespace>ColorSubjector.Resources</StronglyTypedNamespace>
+      <StronglyTypedClassName>Strings</StronglyTypedClassName>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Resources\Strings.*.resx">
+      <DependentUpon>Strings.resx</DependentUpon>
+    </EmbeddedResource>
+
+    <!-- Embedded icon fonts (none for now: the tool uses DevToys' built-in FluentSystemIcons). -->
+    <EmbeddedResource Include="Assets\Fonts\*.ttf" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="ColorSubjector.DevToys.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" Link="README.md" />
+    <None Include="..\..\assets\icon.png" Pack="true" PackagePath="\" Link="icon.png" />
+  </ItemGroup>
+
+</Project>

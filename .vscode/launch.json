@@ -1,4 +1,4 @@
-{        
+{
     "version": "0.2.0",
     "configurations": [
         {
@@ -7,7 +7,7 @@
             "request": "launch",
             "program": "${env:DevToysGuiDebugEntryPoint}",
             "env": {
-                "EXTRAPLUGIN": "${workspaceFolder}/bin/Debug/net8.0"
+                "EXTRAPLUGIN": "${workspaceFolder}/src/ColorSubjector.DevToys/bin/Debug/net8.0"
             },
             "preLaunchTask": "build"
         }

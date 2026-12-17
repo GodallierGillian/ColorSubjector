@@ -49,9 +49,6 @@ $RECYCLE.BIN/
 *.sublime-workspace
 *.sublime-project
 
-# github
-.github/*
-
 # ==========================================
 # Environnement, Secrets et Bases de données
 # ==========================================
