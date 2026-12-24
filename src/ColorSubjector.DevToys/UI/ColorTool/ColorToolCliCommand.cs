@@ -58,12 +58,12 @@ internal sealed class ColorToolCliCommand : ICommandLineTool
         DescriptionResourceName = nameof(Strings.CliInputOptionDescription))]
     internal string? Input { get; set; }
 
-    /// <summary>If set, prints the palette code in this format instead of the conversions.</summary>
+    /// <summary>Unless <see cref="CliExportFormat.None"/>, prints the palette code in this format instead of the conversions.</summary>
     [CommandLineOption(
         Name = "export",
         Alias = "e",
         DescriptionResourceName = nameof(Strings.CliExportOptionDescription))]
-    internal ExportFormat? Export { get; set; }
+    internal CliExportFormat Export { get; set; }
 
     /// <summary>If set, writes the result to this file instead of the console.</summary>
     [CommandLineOption(
@@ -81,7 +81,8 @@ internal sealed class ColorToolCliCommand : ICommandLineTool
         try
         {
             ColorAnalysis analysis = _service.Analyze(Input);
-            string result = Export is ExportFormat format
+            ExportFormat? export = Export == CliExportFormat.None ? null : Enum.Parse<ExportFormat>(Export.ToString());
+            string result = export is ExportFormat format
                 ? _service.Export(analysis.Palette, format)
                 : FormatConversions(analysis);
 
@@ -95,7 +96,7 @@ internal sealed class ColorToolCliCommand : ICommandLineTool
                 Console.WriteLine(string.Format(CultureInfo.CurrentCulture, Strings.CliFileWritten, Output.FullName));
             }
 
-            if (Export is ExportFormat written)
+            if (export is ExportFormat written)
                 logger.LogExportWritten(written, result.Length);
 
             return AppConstants.ExitCodes.Success;
