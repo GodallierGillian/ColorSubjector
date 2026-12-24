@@ -19,7 +19,7 @@
     <value>Sélecteur, convertisseur et palettes de couleurs</value>
   </data>
   <data name="Description" xml:space="preserve">
-    <value>Convertit une couleur dans tous les formats (HEX, RGB, HSL, HSV, CMYK, OKLCH…) et propose nuances, harmonies et une palette accessible pour un site web.</value>
+    <value>Convertit une couleur dans tous les formats et génère nuances, harmonies et palette web accessible.</value>
   </data>
   <data name="AccessibleName" xml:space="preserve">
     <value>Sélecteur et convertisseur de couleurs</value>
@@ -31,10 +31,10 @@
     <value>Convertit une couleur dans tous les formats, ou exporte la palette générée à partir d'elle.</value>
   </data>
   <data name="CliInputOptionDescription" xml:space="preserve">
-    <value>Couleur à analyser : #3b82f6, rgb(59 130 246), hsl(217 91% 60%), oklch(62% 0.19 260), tomato…</value>
+    <value>Couleur à analyser : #3b82f6, rgb(59 130 246), oklch(62% 0.19 260), tomato…</value>
   </data>
   <data name="CliExportOptionDescription" xml:space="preserve">
-    <value>Affiche le code de la palette au lieu des conversions : CssVariables, Scss, TailwindV4, TailwindV3 ou Json.</value>
+    <value>Affiche le code de la palette : CssVariables, Scss, TailwindV4, TailwindV3 ou Json.</value>
   </data>
   <data name="CliOutputOptionDescription" xml:space="preserve">
     <value>Écrit le résultat dans ce fichier au lieu de la console.</value>
@@ -55,7 +55,7 @@
     <value>Impossible d'enregistrer le fichier.</value>
   </data>
   <data name="InputTitle" xml:space="preserve">
-    <value>Couleur  ·  HEX, RGB, HSL, HSV, HWB, CMYK, Lab, LCH, OKLab, OKLCH ou nom CSS</value>
+    <value>Couleur  ·  HEX, RGB, HSL, CMYK, OKLCH, nom CSS…</value>
   </data>
   <data name="RandomButton" xml:space="preserve">
     <value>Aléatoire</value>
@@ -64,10 +64,10 @@
     <value>Format de couleur non reconnu</value>
   </data>
   <data name="InvalidColorDescription" xml:space="preserve">
-    <value>Exemples : #3b82f6 · #38f · rgb(59 130 246) · rgba(59, 130, 246, 0.5) · hsl(217 91% 60%) · hsv(217, 76%, 96%) · cmyk(76%, 47%, 0%, 4%) · oklch(62% 0.19 260) · tomato · 0xFF3B82F6 · 59, 130, 246</value>
+    <value>Exemples : #3b82f6 · rgb(59 130 246) · hsl(217 91% 60%) · oklch(62% 0.19 260) · tomato</value>
   </data>
   <data name="ConversionsTitle" xml:space="preserve">
-    <value>Conversions  ·  cliquez sur une ligne pour copier la valeur</value>
+    <value>Conversions  ·  cliquez sur une ligne pour la copier</value>
   </data>
   <data name="ColumnFormat" xml:space="preserve">
     <value>Format</value>
@@ -160,43 +160,43 @@
     <value>Complémentaire</value>
   </data>
   <data name="HarmonyComplementaryDescription" xml:space="preserve">
-    <value>Teinte opposée sur le cercle chromatique : contraste maximal, idéal pour un bouton d'appel à l'action.</value>
+    <value>Contraste maximal, idéal pour un appel à l'action.</value>
   </data>
   <data name="HarmonySplitComplementary" xml:space="preserve">
     <value>Complémentaires adjacentes</value>
   </data>
   <data name="HarmonySplitComplementaryDescription" xml:space="preserve">
-    <value>Les deux voisines de la complémentaire : contrasté mais plus doux et plus facile à équilibrer.</value>
+    <value>Contrasté, mais plus doux.</value>
   </data>
   <data name="HarmonyAnalogous" xml:space="preserve">
     <value>Analogues</value>
   </data>
   <data name="HarmonyAnalogousDescription" xml:space="preserve">
-    <value>Teintes voisines : rendu harmonieux et calme, bon pour les dégradés et les fonds.</value>
+    <value>Calme, bon pour les dégradés et les fonds.</value>
   </data>
   <data name="HarmonyTriadic" xml:space="preserve">
     <value>Triadique</value>
   </data>
   <data name="HarmonyTriadicDescription" xml:space="preserve">
-    <value>Trois teintes à 120° : vivant et équilibré ; gardez-en une dominante.</value>
+    <value>Vivant ; gardez une couleur dominante.</value>
   </data>
   <data name="HarmonyTetradic" xml:space="preserve">
     <value>Tétradique (rectangle)</value>
   </data>
   <data name="HarmonyTetradicDescription" xml:space="preserve">
-    <value>Deux paires complémentaires : très riche, à doser (une couleur principale, les autres en touches).</value>
+    <value>Très riche ; une couleur principale, les autres en touches.</value>
   </data>
   <data name="HarmonySquare" xml:space="preserve">
     <value>Carré</value>
   </data>
   <data name="HarmonySquareDescription" xml:space="preserve">
-    <value>Quatre teintes à 90° : palette ludique et colorée.</value>
+    <value>Ludique et coloré.</value>
   </data>
   <data name="HarmonyMonochrome" xml:space="preserve">
     <value>Monochrome</value>
   </data>
   <data name="HarmonyMonochromeDescription" xml:space="preserve">
-    <value>Une seule teinte à plusieurs luminosités : élégant et toujours cohérent.</value>
+    <value>Élégant et toujours cohérent.</value>
   </data>
   <data name="RoleBackground" xml:space="preserve">
     <value>Fond</value>
@@ -307,7 +307,7 @@
     <value>Map pratique pour @each</value>
   </data>
   <data name="PreviewFooter" xml:space="preserve">
-    <value>Astuce : cliquez sur une couleur pour copier son code HEX, ou sur ↺ pour en faire la nouvelle couleur de base. Nuances et harmonies sont calculées en OKLCH (espace perceptuel), contrastes selon WCAG 2.2.</value>
+    <value>Cliquez sur une couleur pour la copier, ou sur ↺ pour en faire la couleur de base.</value>
   </data>
   <data name="PreviewCopied" xml:space="preserve">
     <value>Copié : </value>
@@ -346,19 +346,19 @@
     <value>Luminance relative : {0}.</value>
   </data>
   <data name="PreviewAlphaNote" xml:space="preserve">
-    <value>Couleur semi-transparente : les contrastes sont calculés sur fond blanc.</value>
+    <value>Transparence : contrastes calculés sur fond blanc.</value>
   </data>
   <data name="PreviewScaleTitle" xml:space="preserve">
     <value>Nuances</value>
   </data>
   <data name="PreviewScaleDescription" xml:space="preserve">
-    <value>Échelle 50 → 950 façon Tailwind, construite autour de votre couleur (marquée ●). Les pastilles indiquent le contraste d'un texte blanc / noir posé dessus.</value>
+    <value>● indique votre couleur. Petits chiffres : contraste avec un texte blanc / noir.</value>
   </data>
   <data name="PreviewVariantsTitle" xml:space="preserve">
     <value>Variantes</value>
   </data>
   <data name="PreviewVariantsDescription" xml:space="preserve">
-    <value>Mélanges classiques de la couleur avec du blanc (teintes), du noir (ombres) et du gris (tons), de 10 % à 90 %.</value>
+    <value>Mélange avec du blanc, du noir ou du gris, de 10 % à 90 %.</value>
   </data>
   <data name="PreviewTints" xml:space="preserve">
     <value>Teintes</value>
@@ -373,13 +373,13 @@
     <value>Harmonies</value>
   </data>
   <data name="PreviewNeutralNote" xml:space="preserve">
-    <value>Votre couleur est presque neutre (gris) : les harmonies reposent sur la teinte et seront donc très proches les unes des autres. Essayez une couleur plus saturée, ou utilisez plutôt la palette web ci-dessous (l'accent y est automatiquement coloré).</value>
+    <value>Couleur presque neutre : les harmonies se ressembleront. Essayez une couleur plus saturée.</value>
   </data>
   <data name="PreviewWebTitle" xml:space="preserve">
     <value>Palette pour site web</value>
   </data>
   <data name="PreviewWebDescription" xml:space="preserve">
-    <value>Une proposition complète de rôles (fond, texte, primaire, secondaire = analogue +35°, accent = complémentaire, états) en thème clair et sombre. Les couleurs sont ajustées automatiquement pour respecter les contrastes WCAG. Le code correspondant est dans « Export de la palette ».</value>
+    <value>Ajustée pour respecter les contrastes WCAG. Code disponible dans « Export de la palette ».</value>
   </data>
   <data name="PreviewLightTheme" xml:space="preserve">
     <value>Thème clair</value>
@@ -388,10 +388,10 @@
     <value>Thème sombre</value>
   </data>
   <data name="PreviewPrimaryLightened" xml:space="preserve">
-    <value>La couleur primaire a été éclaircie pour rester visible sur le fond (contraste ≥ 3:1).</value>
+    <value>Primaire éclaircie pour rester visible (contraste ≥ 3:1).</value>
   </data>
   <data name="PreviewPrimaryDarkened" xml:space="preserve">
-    <value>La couleur primaire a été assombrie pour rester visible sur le fond (contraste ≥ 3:1).</value>
+    <value>Primaire assombrie pour rester visible (contraste ≥ 3:1).</value>
   </data>
   <data name="PreviewContrastColumn" xml:space="preserve">
     <value>Contraste</value>
