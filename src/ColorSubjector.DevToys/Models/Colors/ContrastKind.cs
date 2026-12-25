@@ -1,4 +1,4 @@
-namespace ColorSubjector.Models;
+namespace ColorSubjector.Models.Colors;
 
 /// <summary>Kind of element whose contrast is checked, which determines the WCAG threshold.</summary>
 public enum ContrastKind

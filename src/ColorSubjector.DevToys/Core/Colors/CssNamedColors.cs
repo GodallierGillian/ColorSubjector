@@ -1,6 +1,7 @@
 using ColorSubjector.Models;
+using ColorSubjector.Models.Colors;
 
-namespace ColorSubjector.Core;
+namespace ColorSubjector.Core.Colors;
 
 /// <summary>The 148 named colors of CSS Color Module Level 4.</summary>
 public static class CssNamedColors

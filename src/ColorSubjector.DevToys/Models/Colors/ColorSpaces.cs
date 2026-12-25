@@ -1,4 +1,4 @@
-namespace ColorSubjector.Models;
+namespace ColorSubjector.Models.Colors;
 
 // Representations of a color in the various color spaces handled by the extension.
 // Angles are in degrees; S, L, V, W, B, C, M, Y and K are in 0..1.

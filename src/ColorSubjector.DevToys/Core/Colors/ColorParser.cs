@@ -1,9 +1,10 @@
 using System.Globalization;
 using System.Text.RegularExpressions;
 using ColorSubjector.Models;
+using ColorSubjector.Models.Colors;
 using ColorSubjector.Utils.Constants;
 
-namespace ColorSubjector.Core;
+namespace ColorSubjector.Core.Colors;
 
 /// <summary>
 /// Parses a color written in any common format:

@@ -1,9 +1,10 @@
 using System.Globalization;
 using System.Text;
 using ColorSubjector.Models;
+using ColorSubjector.Models.Palettes;
 using ColorSubjector.Resources;
 
-namespace ColorSubjector.Core;
+namespace ColorSubjector.Core.Palettes;
 
 /// <summary>Exports a generated palette as code ready to paste into a web project.</summary>
 public static class PaletteExporter

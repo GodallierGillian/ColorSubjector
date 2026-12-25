@@ -1,8 +1,11 @@
 using System.Globalization;
+using ColorSubjector.Core.Colors;
 using ColorSubjector.Models;
+using ColorSubjector.Models.Colors;
+using ColorSubjector.Models.Palettes;
 using ColorSubjector.Resources;
 
-namespace ColorSubjector.Core;
+namespace ColorSubjector.Core.Palettes;
 
 /// <summary>
 /// Generates scales, variants, harmonies and an accessible website palette from a color.

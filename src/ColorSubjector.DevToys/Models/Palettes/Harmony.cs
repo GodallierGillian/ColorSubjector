@@ -1,4 +1,4 @@
-namespace ColorSubjector.Models;
+namespace ColorSubjector.Models.Palettes;
 
 /// <summary>A color harmony (complementary, triadic…) built from the base color.</summary>
 /// <param name="Name">Localized name of the harmony.</param>

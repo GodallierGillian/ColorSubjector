@@ -1,4 +1,5 @@
 using ColorSubjector.Models;
+using ColorSubjector.Models.Palettes;
 
 namespace ColorSubjector.UI.ColorTool;
 

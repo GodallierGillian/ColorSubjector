@@ -5,6 +5,8 @@ using ColorSubjector.Core;
 using ColorSubjector.Data;
 using ColorSubjector.Data.Interfaces;
 using ColorSubjector.Models;
+using ColorSubjector.Models.Colors;
+using ColorSubjector.Models.Palettes;
 using ColorSubjector.Resources;
 using ColorSubjector.Utils.Constants;
 using ColorSubjector.Utils.Exceptions;

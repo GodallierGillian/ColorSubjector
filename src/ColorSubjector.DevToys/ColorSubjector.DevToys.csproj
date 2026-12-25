@@ -35,8 +35,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <!-- The API version must be <= the installed DevToys version. -->
-    <PackageReference Include="DevToys.Api" Version="2.0.9-preview" />
+    <!-- Latest DevToys.Api: extensions built with 2.0.10 still load in DevToys 2.0.9. -->
+    <PackageReference Include="DevToys.Api" Version="2.0.10-preview" />
   </ItemGroup>
 
   <ItemGroup>

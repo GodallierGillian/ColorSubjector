@@ -1,8 +1,9 @@
 using System.Globalization;
 using ColorSubjector.Models;
+using ColorSubjector.Models.Colors;
 using ColorSubjector.Resources;
 
-namespace ColorSubjector.Core;
+namespace ColorSubjector.Core.Colors;
 
 /// <summary>Produces the textual representations of a color in every usual format.</summary>
 public static class ColorFormatter

@@ -1,4 +1,5 @@
 using ColorSubjector.Models;
+using ColorSubjector.Models.Palettes;
 using Microsoft.Extensions.Logging;
 
 namespace ColorSubjector.Utils.Logging;

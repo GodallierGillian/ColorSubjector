@@ -1,4 +1,6 @@
-namespace ColorSubjector.Models;
+using ColorSubjector.Models.Colors;
+
+namespace ColorSubjector.Models.Palettes;
 
 /// <summary>Everything generated from a base color: scales, variants, harmonies and website themes.</summary>
 /// <param name="Base">Opaque base color.</param>

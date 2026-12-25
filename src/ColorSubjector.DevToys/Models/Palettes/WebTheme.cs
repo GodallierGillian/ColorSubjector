@@ -1,6 +1,7 @@
+using ColorSubjector.Models.Colors;
 using ColorSubjector.Resources;
 
-namespace ColorSubjector.Models;
+namespace ColorSubjector.Models.Palettes;
 
 /// <summary>A named color role of a website theme (e.g. <c>primary</c>, <c>text-muted</c>).</summary>
 /// <param name="Key">Technical key, used as CSS variable / token name.</param>

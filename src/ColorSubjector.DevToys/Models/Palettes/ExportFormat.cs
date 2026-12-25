@@ -1,4 +1,4 @@
-namespace ColorSubjector.Models;
+namespace ColorSubjector.Models.Palettes;
 
 /// <summary>Code formats in which a palette can be exported.</summary>
 public enum ExportFormat

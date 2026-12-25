@@ -1,6 +1,6 @@
 using ColorSubjector.Resources;
 
-namespace ColorSubjector.Models;
+namespace ColorSubjector.Models.Colors;
 
 /// <summary>Result of a WCAG 2.x contrast check between two colors of a theme.</summary>
 /// <param name="Label">Localized description of the checked pair (e.g. "Text on background").</param>

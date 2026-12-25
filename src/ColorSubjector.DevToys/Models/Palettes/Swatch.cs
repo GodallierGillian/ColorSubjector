@@ -1,4 +1,6 @@
-namespace ColorSubjector.Models;
+using ColorSubjector.Models.Colors;
+
+namespace ColorSubjector.Models.Palettes;
 
 /// <summary>A labeled color of a palette.</summary>
 /// <param name="Label">Label displayed with the color (scale step, harmony angle…).</param>

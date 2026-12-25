@@ -1,4 +1,4 @@
-namespace ColorSubjector.Models;
+namespace ColorSubjector.Models.Colors;
 
 /// <summary>
 /// sRGB color (gamma-encoded components, 0..1) with an alpha channel (0..1).

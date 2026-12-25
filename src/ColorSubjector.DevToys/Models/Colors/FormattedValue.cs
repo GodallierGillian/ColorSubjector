@@ -1,4 +1,4 @@
-namespace ColorSubjector.Models;
+namespace ColorSubjector.Models.Colors;
 
 /// <summary>A color written in a given format (one row of the conversion table).</summary>
 /// <param name="Format">Localized name of the format.</param>
