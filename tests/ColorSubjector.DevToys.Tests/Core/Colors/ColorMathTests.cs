@@ -1,7 +1,9 @@
 using ColorSubjector.Core;
+using ColorSubjector.Core.Colors;
 using ColorSubjector.Models;
+using ColorSubjector.Models.Colors;
 
-namespace ColorSubjector.Tests.Core;
+namespace ColorSubjector.Tests.Core.Colors;
 
 /// <summary>Tests of the color space conversions and WCAG computations of <see cref="ColorMath"/>.</summary>
 public sealed class ColorMathTests

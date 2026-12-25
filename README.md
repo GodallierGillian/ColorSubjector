@@ -38,6 +38,8 @@ Available in **English** and **French** (follows the DevToys language setting).
 
 ## Project structure
 
+Every folder has a `README.md` describing its role and files: start with [src/ColorSubjector.DevToys](src/ColorSubjector.DevToys/README.md).
+
 ```
 src/ColorSubjector.DevToys/
 ├── Assets/Fonts/          Embedded icon fonts (*.ttf), loaded automatically
@@ -54,7 +56,7 @@ tests/ColorSubjector.DevToys.Tests/   xUnit tests (Core, Data, UI/CLI)
 
 ## Development
 
-- Target: `net8.0` (DevToys 2.x runs on .NET 8), `DevToys.Api` 2.0.9-preview.
+- Target: `net8.0` (DevToys 2.x runs on .NET 8), `DevToys.Api` 2.0.10-preview.
 - Build and test: `dotnet test ColorSubjector.DevToys.sln`.
 - Debugging: set the `DevToysGuiDebugEntryPoint` environment variable to `DevToys.exe`, then run the VS Code
   profile "Lancer DevToys Debug" or the Visual Studio profile "DevToys GUI"; both pass `EXTRAPLUGIN` pointing to the build output.

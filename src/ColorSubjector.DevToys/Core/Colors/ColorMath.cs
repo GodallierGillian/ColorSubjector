@@ -1,6 +1,7 @@
 using ColorSubjector.Models;
+using ColorSubjector.Models.Colors;
 
-namespace ColorSubjector.Core;
+namespace ColorSubjector.Core.Colors;
 
 /// <summary>
 /// Conversions between color spaces. Formulas and matrices follow CSS Color Module Level 4

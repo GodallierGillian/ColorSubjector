@@ -1,6 +1,7 @@
 using System.Reflection;
 using ColorSubjector.Data;
 using ColorSubjector.Models;
+using ColorSubjector.Models.Palettes;
 using ColorSubjector.UI.ColorTool;
 using ColorSubjector.Utils.Constants;
 using DevToys.Api;

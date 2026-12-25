@@ -2,7 +2,10 @@ using System.Globalization;
 using System.Net;
 using System.Text;
 using ColorSubjector.Core;
+using ColorSubjector.Core.Colors;
 using ColorSubjector.Models;
+using ColorSubjector.Models.Colors;
+using ColorSubjector.Models.Palettes;
 using ColorSubjector.Resources;
 
 namespace ColorSubjector.UI.ColorTool;

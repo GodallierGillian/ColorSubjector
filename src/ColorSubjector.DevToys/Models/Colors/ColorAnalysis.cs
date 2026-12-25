@@ -1,4 +1,6 @@
-namespace ColorSubjector.Models;
+using ColorSubjector.Models.Palettes;
+
+namespace ColorSubjector.Models.Colors;
 
 /// <summary>Complete result of the analysis of a color typed by the user.</summary>
 /// <param name="Input">Text typed by the user (trimmed).</param>

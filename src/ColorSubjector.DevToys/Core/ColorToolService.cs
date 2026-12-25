@@ -1,5 +1,9 @@
 using System.Globalization;
+using ColorSubjector.Core.Colors;
+using ColorSubjector.Core.Palettes;
 using ColorSubjector.Models;
+using ColorSubjector.Models.Colors;
+using ColorSubjector.Models.Palettes;
 using ColorSubjector.Resources;
 using ColorSubjector.Utils.Exceptions;
 

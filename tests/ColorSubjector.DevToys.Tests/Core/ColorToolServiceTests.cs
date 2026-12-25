@@ -1,6 +1,9 @@
 using System.Text.Json;
 using ColorSubjector.Core;
+using ColorSubjector.Core.Colors;
 using ColorSubjector.Models;
+using ColorSubjector.Models.Colors;
+using ColorSubjector.Models.Palettes;
 using ColorSubjector.Utils.Exceptions;
 
 namespace ColorSubjector.Tests.Core;
